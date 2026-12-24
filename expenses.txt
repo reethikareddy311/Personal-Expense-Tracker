@@ -1,0 +1,4 @@
+Travel,150.0,daily
+Food,250.0,daily
+Travel,150.0,Daily
+Shopping,500.0,Monthly
